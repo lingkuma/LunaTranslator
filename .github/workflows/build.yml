@@ -3,8 +3,8 @@ name: Build
 
 on:
   workflow_dispatch:
-  # push:
-  #   paths: [ '.github/workflows/build.yml','.github/workflows/buildluna.yml','src/**']
+  push:
+    branches: [ 'build/moss-sse' ]
   pull_request:
     paths: [ '.github/workflows/build.yml','.github/workflows/buildluna.yml','src/**']
 
